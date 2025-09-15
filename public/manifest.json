@@ -1,0 +1,27 @@
+{
+  "name": "CineStream - Sua Plataforma de Filmes",
+  "short_name": "CineStream",
+  "description": "Descubra filmes e séries incríveis com recomendações personalizadas por IA",
+  "theme_color": "#ef4444",
+  "background_color": "#0a0a0a",
+  "display": "standalone",
+  "orientation": "portrait",
+  "scope": "/",
+  "start_url": "/",
+  "lang": "pt-BR",
+  "categories": ["entertainment", "lifestyle"],
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/icon-512x512.png", 
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable any"
+    }
+  ]
+}
